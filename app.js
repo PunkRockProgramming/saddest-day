@@ -97,32 +97,81 @@ function esc(s) {
   return (s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 
+// ── Grouping helpers ───────────────────────────────────────────────────
+
+function locationBucket(p) {
+  return p.city === 'Salem' ? 'salem' : 'boston';
+}
+
+const LOCATION_ORDER = ['boston', 'salem'];
+const LOCATION_LABELS = { boston: 'Boston Area', salem: 'Salem' };
+
 // ── List rendering ─────────────────────────────────────────────────────
 
 function renderList() {
   const items = filtered();
   resultCount.textContent = `${items.length} / ${places.length} places`;
 
-  cardGrid.innerHTML = items.map(p => {
-    const color = CATEGORY_COLORS[p.category] || '#666';
-    const sc = statusClass(p.status);
-    const cardClass = sc ? `status-${sc === 'info' ? 'info' : sc}` : '';
-    const desc = p.description.length > 115
-      ? p.description.slice(0, 115).trimEnd() + '…'
-      : p.description;
-    const tags = (p.tags || []).slice(0, 4).map(t => `<span class="tag">#${esc(t)}</span>`).join('');
+  if (!items.length) {
+    cardGrid.innerHTML = '<div class="empty-state">No places match the current filters.</div>';
+    return;
+  }
 
-    return `<div class="place-card ${cardClass}" data-id="${p.id}" role="button" tabindex="0">
-  <div class="card-top">
-    <span class="cat-tag" style="--cat-color:${color}">${p.category.toUpperCase()}</span>
+  // Build location → category → places structure
+  const groups = {};
+  items.forEach(p => {
+    const loc = locationBucket(p);
+    if (!groups[loc]) groups[loc] = {};
+    if (!groups[loc][p.category]) groups[loc][p.category] = [];
+    groups[loc][p.category].push(p);
+  });
+
+  let html = '';
+
+  LOCATION_ORDER.forEach(loc => {
+    if (!groups[loc]) return;
+    const locCats = groups[loc];
+    const count = Object.values(locCats).reduce((s, arr) => s + arr.length, 0);
+
+    html += `<section class="location-group">
+<div class="location-header">
+  <span class="location-label">${LOCATION_LABELS[loc]}</span>
+  <span class="location-count">${count} place${count !== 1 ? 's' : ''}</span>
+</div>`;
+
+    categories.forEach(cat => {
+      if (!locCats[cat] || !locCats[cat].length) return;
+      const color = CATEGORY_COLORS[cat] || '#666';
+
+      html += `<div class="category-group">
+<div class="category-header" style="--cat-color:${color}">
+  <span class="cat-diamond" style="background:${color}"></span>
+  <span class="category-header-label">${cat.toUpperCase()}</span>
+</div>`;
+
+      locCats[cat].forEach(p => {
+        const sc = statusClass(p.status);
+        const cardClass = sc ? `status-${sc}` : '';
+        const tags = (p.tags || []).map(t => `<span class="tag">#${esc(t)}</span>`).join('');
+
+        html += `<div class="place-card ${cardClass}" data-id="${p.id}" role="button" tabindex="0" style="--cat-color:${color}">
+  <div class="card-row-top">
+    <div class="card-name">${esc(p.name)}</div>
     ${statusFlag(p.status)}
   </div>
-  <div class="card-name">${esc(p.name)}</div>
   <div class="card-city">${esc(p.city)}</div>
-  <div class="card-desc">${esc(desc)}</div>
+  <div class="card-desc">${esc(p.description)}</div>
   <div class="card-tags">${tags}</div>
 </div>`;
-  }).join('');
+      });
+
+      html += '</div>'; // .category-group
+    });
+
+    html += '</section>'; // .location-group
+  });
+
+  cardGrid.innerHTML = html;
 
   cardGrid.querySelectorAll('.place-card').forEach(el => {
     el.addEventListener('click', () => showDetail(el.dataset.id));

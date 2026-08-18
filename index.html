@@ -205,30 +205,82 @@
 
     .clear-btn:hover { border-color: var(--red-dim); color: var(--red); }
 
-    /* ── CARD GRID ── */
+    /* ── CARD LIST ── */
     #card-grid {
       flex: 1;
       overflow-y: auto;
-      padding: 14px;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 10px;
-      align-content: start;
     }
 
-    .place-card {
+    /* Location section */
+    .location-group {}
+
+    .location-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 13px 18px 11px;
+      background: var(--bg);
+      border-bottom: 2px solid var(--red);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .location-label {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.1rem;
+      letter-spacing: 5px;
+      color: var(--red);
+    }
+
+    .location-count {
+      font-family: 'Courier Prime', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 1px;
+      color: var(--muted);
+    }
+
+    /* Category sub-group */
+    .category-group {}
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 18px 7px;
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--border);
-      padding: 12px 13px;
+      border-bottom: 1px solid var(--border);
+      border-left: 3px solid var(--cat-color, var(--border));
+    }
+
+    .cat-diamond {
+      width: 8px;
+      height: 8px;
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    .category-header-label {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+    }
+
+    /* Place cards — full-width rows */
+    .place-card {
+      display: block;
+      background: var(--surface);
+      border-left: 3px solid var(--cat-color, var(--border));
+      border-bottom: 1px solid var(--border);
+      padding: 16px 18px;
       cursor: pointer;
-      transition: border-color 0.1s, box-shadow 0.1s;
+      transition: background 0.1s;
       user-select: none;
     }
 
     .place-card:hover, .place-card:focus-visible {
-      border-color: var(--border-bright);
-      box-shadow: 3px 3px 0 var(--red-dim);
+      background: var(--surface2);
       outline: none;
     }
 
@@ -236,11 +288,12 @@
     .place-card.status-warn { border-left-color: var(--gold); }
     .place-card.status-info { border-left-color: var(--muted); }
 
-    .card-top {
+    .card-row-top {
       display: flex;
-      justify-content: space-between;
       align-items: flex-start;
-      margin-bottom: 7px;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 3px;
     }
 
     .cat-tag {
@@ -256,8 +309,9 @@
 
     .status-flag {
       font-family: 'Courier Prime', monospace;
-      font-size: 0.8rem;
+      font-size: 0.85rem;
       line-height: 1;
+      flex-shrink: 0;
     }
 
     .flag-bad { color: var(--red-bright); }
@@ -266,39 +320,51 @@
 
     .card-name {
       font-family: 'Special Elite', serif;
-      font-size: 0.9rem;
+      font-size: 1.05rem;
       color: var(--text);
       line-height: 1.3;
-      margin-bottom: 2px;
     }
 
     .card-city {
       font-family: 'Courier Prime', monospace;
-      font-size: 0.58rem;
+      font-size: 0.6rem;
       color: var(--muted);
       letter-spacing: 1.5px;
       text-transform: uppercase;
-      margin-bottom: 7px;
+      margin-bottom: 8px;
     }
 
     .card-desc {
-      font-size: 0.77rem;
+      font-size: 0.85rem;
       color: #a09080;
-      line-height: 1.4;
-      margin-bottom: 8px;
+      line-height: 1.5;
+      margin-bottom: 9px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .card-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 4px;
+      gap: 5px;
     }
 
     .tag {
       font-family: 'Courier Prime', monospace;
-      font-size: 0.58rem;
+      font-size: 0.6rem;
       color: var(--ghost);
       letter-spacing: 0.5px;
+    }
+
+    .empty-state {
+      padding: 48px 20px;
+      text-align: center;
+      font-family: 'Courier Prime', monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 1px;
     }
 
     /* ── MAP VIEW ── */
@@ -604,18 +670,8 @@
       .filter-group { flex-shrink: 0; }
       .filter-group .sidebar-label { display: none; }
 
-      #card-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-        padding: 10px;
-      }
-
       #detail-panel { width: 100%; }
       #map-legend { display: none; }
-    }
-
-    @media (max-width: 400px) {
-      #card-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>

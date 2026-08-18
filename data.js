@@ -29,7 +29,7 @@ const PLACES_DATA = {
       "name": "Bright 3BR Boston Gem | Free Parking (hosted by Kevin)",
       "category": "lodging",
       "city": "Boston (Brighton)",
-      "address": "Boston Landing / Brighton area (exact address released after booking confirmation)",
+      "address": "7 South Waverly Street, Boston, MA 02135",
       "lat": 42.3566466,
       "lng": -71.1439322,
       "hours": "Check-in/out per Airbnb listing",
