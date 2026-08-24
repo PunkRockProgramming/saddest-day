@@ -196,9 +196,20 @@ function showDetail(id) {
     ? `<div><span class="field-label">${label}</span><span class="field-val">${esc(val)}</span></div>`
     : '';
 
-  const linkField = (label, url) => url
-    ? `<div><span class="field-label">${label}</span><a class="field-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ''))}</a></div>`
+  const linkField = (label, url, display) => url
+    ? `<div><span class="field-label">${label}</span><a class="field-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(display || url.replace(/^https?:\/\//, ''))}</a></div>`
     : '';
+
+  // Fall back to Google Maps for places without a website
+  const skipMaps = p.category === 'logistics'
+    || /not visitable|informational only|historical.*only/i.test(p.status || '')
+    || /private residence|circulates show-by-show|not publicized|^N\/A|^Applies to/i.test(p.address || '');
+  const mapsQ = encodeURIComponent(
+    p.lat != null ? `${p.name} ${p.address}` : `${p.name} ${p.city}`
+  );
+  const externalUrl  = p.website || (!skipMaps ? `https://www.google.com/maps/search/?api=1&query=${mapsQ}` : null);
+  const externalLabel = p.website ? 'WEBSITE' : 'GOOGLE MAPS';
+  const externalDisplay = p.website ? null : 'Search on Google Maps →';
 
   let bannerHtml = '';
   if (sc === 'bad' || sc === 'warn') {
@@ -216,7 +227,7 @@ ${bannerHtml}
   ${field('ADDRESS', p.address)}
   ${field('HOURS', p.hours)}
   ${field('PRICE', p.price)}
-  ${linkField('WEBSITE', p.website)}
+  ${linkField(externalLabel, externalUrl, externalDisplay)}
 </div>
 <div class="detail-section">
   <div class="section-label">WHAT IT IS</div>
