@@ -7,7 +7,7 @@ const PLACES_DATA = {
     "base": "Boston Landing / Brighton, MA"
   },
   "categories": ["venue", "lodging", "museum", "folklore", "occult", "food", "bar", "records", "books", "neighborhood", "history", "activity", "logistics"],
-  "cities": ["Boston (Brighton)", "Boston (Allston)", "Boston (Chinatown)", "Boston (Fenway)", "Boston (Seaport)", "Boston (Dorchester)", "Boston (Beacon Hill)", "Boston (North End)", "Boston (downtown)", "Boston (Christian Science Plaza)", "Boston/Salem", "Cambridge", "Cambridge (Central Square)", "Cambridge (Harvard Square)", "Watertown", "Salem", "Multiple"],
+  "cities": ["Boston (Brighton)", "Boston (Allston)", "Boston (Back Bay)", "Boston (Chinatown)", "Boston (Fenway)", "Boston (Seaport)", "Boston (Dorchester)", "Boston (Beacon Hill)", "Boston (North End)", "Boston (downtown)", "Boston (Christian Science Plaza)", "Boston/Salem", "Cambridge", "Cambridge (Central Square)", "Cambridge (Harvard Square)", "Watertown", "Salem", "Multiple"],
   "places": [
     {
       "id": "saddest-day-2026",
@@ -397,6 +397,51 @@ const PLACES_DATA = {
       "description": "Scholarly/literary specialist, ~15,000 titles, strong philosophy/history/art sections, high turnover from university donations.",
       "why": "Best pick if the group wants something more academic/literary than Rodney's general stock.",
       "tags": ["needs-follow-up"],
+      "status": "needs address/hours verification"
+    },
+    {
+      "id": "brattle-book-shop",
+      "name": "Brattle Book Shop",
+      "category": "books",
+      "city": "Boston (downtown)",
+      "address": "9 West St, Boston, MA 02111",
+      "lat": 42.3546787,
+      "lng": -71.0620316,
+      "hours": "Mon–Sat 9 AM–5:30 PM — verify Dec hours, likely closed Sun",
+      "price": "$1–$8 outdoor bins; used/rare inside varies widely",
+      "description": "One of America's oldest continuously operating used bookstores (est. 1825). Famous for the outdoor stalls in the alley alongside the building — $1, $5, and $8 bins in the open air. Three-story interior: general used downstairs, antiquarian and collectibles up top. Owner Ken Gloss is a fixture on PBS Antiques Roadshow appraising rare books.",
+      "why": "The outdoor alley stalls alone are worth the detour — cheap, genuinely weird, all-weather (they've run through Boston winters for 200 years).",
+      "tags": ["antiquarian", "outdoor-stalls", "institution", "downtown"],
+      "status": "confirmed — verify December hours"
+    },
+    {
+      "id": "trident-booksellers",
+      "name": "Trident Booksellers & Café",
+      "category": "books",
+      "city": "Boston (Back Bay)",
+      "address": "338 Newbury St, Boston, MA 02115",
+      "lat": 42.3482979,
+      "lng": -71.0866366,
+      "hours": "Daily 8 AM–10 PM",
+      "price": "New books at cover price; full café attached",
+      "description": "Independent bookstore and café on Newbury Street since 1984. Strong small press, alternative, poetry, queer studies, and philosophy sections alongside a full café. One of the few Boston bookstores reliably open late and on holidays.",
+      "why": "Good-faith indie with actual counterculture selection and a café to sit in — useful if you need a warm place to read on a December afternoon.",
+      "tags": ["indie", "cafe", "late-night", "small-press"],
+      "status": "confirmed"
+    },
+    {
+      "id": "pyramid-books-salem",
+      "name": "Pyramid Books",
+      "category": "books",
+      "city": "Salem",
+      "address": "Derby St, Salem, MA 01970 (exact number not confirmed)",
+      "lat": 42.5208468,
+      "lng": -70.8890411,
+      "hours": "Unverified — likely daily given Salem tourist district",
+      "price": "New books, crystals, and tools at retail",
+      "description": "Metaphysical and occult bookstore in Salem's Derby Street area. Books on witchcraft, ceremonial magic, herbalism, tarot, astrology, and folk religion alongside crystals, altar tools, and decks.",
+      "why": "Most substantive occult book selection on the Salem day trip — actual books rather than witch-trial tourism kitsch.",
+      "tags": ["occult", "metaphysical", "tarot", "witchcraft"],
       "status": "needs address/hours verification"
     },
     {
