@@ -196,6 +196,10 @@ function showDetail(id) {
     ? `<div><span class="field-label">${label}</span><span class="field-val">${esc(val)}</span></div>`
     : '';
 
+  const linkField = (label, url) => url
+    ? `<div><span class="field-label">${label}</span><a class="field-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ''))}</a></div>`
+    : '';
+
   let bannerHtml = '';
   if (sc === 'bad' || sc === 'warn') {
     bannerHtml = `<div class="status-banner is-${sc}">⚠ ${esc(p.status)}</div>`;
@@ -212,6 +216,7 @@ ${bannerHtml}
   ${field('ADDRESS', p.address)}
   ${field('HOURS', p.hours)}
   ${field('PRICE', p.price)}
+  ${linkField('WEBSITE', p.website)}
 </div>
 <div class="detail-section">
   <div class="section-label">WHAT IT IS</div>

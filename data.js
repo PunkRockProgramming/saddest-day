@@ -22,7 +22,8 @@ const PLACES_DATA = {
       "description": "Converge-curated two-day festival, no barrier, no overlapping sets. Sat: Converge, Cave In, Emma Ruth Rundle, Pig Pen, Deaf Club, Final Gasp + TBA. Sun: Converge (\"Jane Doe\" 25th anniversary set), Chat Pile, Baroness, Agriculture, Reversal of Man, Habak, Fuming Mouth.",
       "why": "The reason for the whole trip.",
       "tags": ["hardcore", "metal", "festival", "must-see"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.axs.com/events/1479202/converge-presents-saddest-day-2026-tickets"
     },
     {
       "id": "airbnb-kevin",
@@ -37,7 +38,8 @@ const PLACES_DATA = {
       "description": "3BR/1BA classic Boston three-decker, 2 queen + 1 double. Free on-site parking. 5-min walk to Boston Landing station — same distance to Roadrunner.",
       "why": "Booked. This is home base.",
       "tags": ["booked", "parking", "near-venue"],
-      "status": "confirmed — reservation active"
+      "status": "confirmed — reservation active",
+      "website": null
     },
     {
       "id": "salem-witch-board-museum",
@@ -52,7 +54,8 @@ const PLACES_DATA = {
       "description": "One-to-two-room museum entirely devoted to Ouija/talking board history, run personally by owner John Kozik (Treasurer, Talking Board Historical Society). Self-guided or, if he's around, a live tour that reviews consistently call the best thing they did in Salem.",
       "why": "The actual find in Salem. Small, personal, not a tourist-trap diorama show — lets you take photos, which most Salem museums don't.",
       "tags": ["hidden-gem", "occult", "do-not-miss"],
-      "status": "confirmed via multiple sources, current as of 2026"
+      "status": "confirmed via multiple sources, current as of 2026",
+      "website": null
     },
     {
       "id": "witch-house",
@@ -67,7 +70,8 @@ const PLACES_DATA = {
       "description": "Home of Judge Jonathan Corwin (1642/1675-built), the only structure in Salem with a direct physical tie to the 1692 trials. Everything else in town is dramatization or reconstruction.",
       "why": "Real history vs. Salem's usual theater.",
       "tags": ["authentic", "historic"],
-      "status": "needs verification — seasonal hours may exclude December"
+      "status": "needs verification — seasonal hours may exclude December",
+      "website": "https://thewitchhouse.org"
     },
     {
       "id": "proctors-ledge",
@@ -82,7 +86,8 @@ const PLACES_DATA = {
       "description": "The confirmed 1692 execution site (confirmed by historians in Jan 2016, memorial dedicated July 2017). Quiet stone memorial, no gift shop, no crowds — the opposite of the Essex St strip.",
       "why": "For understanding the real history and weight of what happened, not the packaged version.",
       "tags": ["free", "quiet", "historic", "outdoor"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": null
     },
     {
       "id": "godcity-studio",
@@ -97,7 +102,8 @@ const PLACES_DATA = {
       "description": "Kurt Ballou's studio, where most of Converge's catalog was recorded. Converge itself formed in Salem in 1990.",
       "why": "Direct lineage to the band headlining the festival — worth knowing about even without a way to visit.",
       "tags": ["folklore", "converge", "context-only"],
-      "status": "not visitable — informational only"
+      "status": "not visitable — informational only",
+      "website": "https://www.godcitystudio.com"
     },
     {
       "id": "salem-witch-museum",
@@ -112,7 +118,8 @@ const PLACES_DATA = {
       "description": "The big, famous, campy one — dramatized diorama theater in a converted church.",
       "why": "Included for completeness only. USA Today named it one of the biggest tourist traps in the world. Skip unless the group specifically wants the kitsch experience.",
       "tags": ["skip-unless-wanted", "touristy"],
-      "status": "confirmed, deliberately not recommended"
+      "status": "confirmed, deliberately not recommended",
+      "website": "https://salemwitchmuseum.com"
     },
     {
       "id": "hauswitch",
@@ -127,7 +134,8 @@ const PLACES_DATA = {
       "description": "Modern metaphysical lifestyle shop — earth magic, herbalism, aura photography, home goods with a witchy bent. Owner Erica Feldmann has written two published books on the practice.",
       "why": "Consistently the top-ranked \"not campy\" occult shop in Salem.",
       "tags": ["highly-rated", "modern"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://hauswitchstore.com"
     },
     {
       "id": "crow-haven-corner",
@@ -142,7 +150,8 @@ const PLACES_DATA = {
       "description": "Salem's oldest witch shop, run by Lorelei (\"the Love Witch,\" as seen on The Bachelorette). Crystals, mojo bags, occult books, jewelry, and an in-house tarot/palmistry team.",
       "why": "The most iconic single shop in Salem, and it earns the reputation.",
       "tags": ["iconic", "readings-available", "late-hours"],
-      "status": "confirmed — good option for a Friday night visit given the late weekend hours"
+      "status": "confirmed — good option for a Friday night visit given the late weekend hours",
+      "website": "https://www.crowhavencorner.com"
     },
     {
       "id": "covens-cottage",
@@ -157,7 +166,8 @@ const PLACES_DATA = {
       "description": "Family-owned, focused on Norse/Germanic/Celtic/nature-based paths, heavy on handcrafted goods from local witches and artisans. Dried herbs hanging from the ceiling, less commercial feel than the Essex St mainstream shops.",
       "why": "The most \"authentic over commercial\" pick per repeat visitor accounts.",
       "tags": ["handcrafted", "quiet"],
-      "status": "confirmed, but check current hours day-of"
+      "status": "confirmed, but check current hours day-of",
+      "website": "https://thecovenscottage.com"
     },
     {
       "id": "pyramid-books",
@@ -172,7 +182,8 @@ const PLACES_DATA = {
       "description": "Long-running Salem metaphysical bookshop.",
       "why": "Came up repeatedly in research but status is genuinely unclear.",
       "tags": ["verify-before-relying-on"],
-      "status": "UNVERIFIED — some listings show closed. Confirm before building an itinerary around it."
+      "status": "UNVERIFIED — some listings show closed. Confirm before building an itinerary around it.",
+      "website": null
     },
     {
       "id": "hex-omen",
@@ -187,7 +198,8 @@ const PLACES_DATA = {
       "description": "Paired occult shops mentioned frequently alongside the bigger names.",
       "why": "Flagged for a follow-up pass — not enough verified detail yet.",
       "tags": ["needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "life-alive-salem",
@@ -202,7 +214,8 @@ const PLACES_DATA = {
       "description": "Salem outpost of the Cambridge/Boston vegan-forward chain — grain bowls, smoothies, fully plant-based menu with clear labeling.",
       "why": "Reliable, fully vegan, open every day including whatever day you go.",
       "tags": ["vegan", "reliable", "daily-hours"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.lifealive.com"
     },
     {
       "id": "gulu-gulu-cafe",
@@ -217,7 +230,8 @@ const PLACES_DATA = {
       "description": "Bohemian cafe/bar — veggie-friendly sandwiches, soups, and an extensive sweet/savory crepe menu, plus a strong craft beer list. Live music some nights.",
       "why": "Doubles as a legit late option if going Friday night (open till 1 AM Thu-Sat) and a normal lunch stop if going by day.",
       "tags": ["vegetarian-friendly", "late-hours", "dual-purpose"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.gulugulucafe.com"
     },
     {
       "id": "organic-garden-cafe",
@@ -232,7 +246,8 @@ const PLACES_DATA = {
       "description": "Longtime local favorite, organic/health-focused menu.",
       "why": "Repeatedly cited as a go-to vegetarian spot by locals.",
       "tags": ["needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "not-ya-mamas",
@@ -247,7 +262,8 @@ const PLACES_DATA = {
       "description": "Fully vegan counter-service cafe.",
       "why": "Top-ranked vegan spot in Salem searches, worth a stop for a quick bite.",
       "tags": ["vegan", "needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "all-souls-lounge",
@@ -262,7 +278,8 @@ const PLACES_DATA = {
       "description": "Dive-y atmosphere, full bar, vegan-friendly kitchen, one of the only places actually open late in Salem.",
       "why": "If Friday night, this is a real option, not a tourist trap.",
       "tags": ["late-night", "vegan-friendly"],
-      "status": "confirmed open late, exact address needs a follow-up"
+      "status": "confirmed open late, exact address needs a follow-up",
+      "website": null
     },
     {
       "id": "hallowed-ground",
@@ -277,7 +294,8 @@ const PLACES_DATA = {
       "description": "Salem's own speakeasy — crafted cocktails, late-night bites.",
       "why": "Atmosphere pick for a Friday night stop.",
       "tags": ["speakeasy", "needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "ritual-arts",
@@ -292,7 +310,8 @@ const PLACES_DATA = {
       "description": "Long-running (40+ years) Allston occult/ritual shop — crystals, goddess statues, handmade jewelry, huge tarot/oracle deck selection, resident shop cat.",
       "why": "The one shop that kept surfacing across every search as THE local go-to. 5-min walk from the Boston Landing area.",
       "tags": ["local-favorite", "near-lodging", "do-not-miss"],
-      "status": "confirmed, currently open"
+      "status": "confirmed, currently open",
+      "website": null
     },
     {
       "id": "open-doors",
@@ -307,7 +326,8 @@ const PLACES_DATA = {
       "description": "Deeper esoteric/spirituality bookstore, covers religion, spirituality, esotericism, nature, psychology, heavy on crystals.",
       "why": "Backup/extension if Ritual Arts isn't enough.",
       "tags": ["needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "in-your-ear",
@@ -322,7 +342,8 @@ const PLACES_DATA = {
       "description": "Longtime Boston-area record shop (est. 1982), punk/indie/soul/jazz-leaning stock, ~50,000 items historically.",
       "why": "Was a strong pick in every \"best Boston record store\" list, but closure signals need resolving.",
       "tags": ["verify-before-relying-on"],
-      "status": "UNVERIFIED / possibly closed — confirm current status before the trip"
+      "status": "UNVERIFIED / possibly closed — confirm current status before the trip",
+      "website": null
     },
     {
       "id": "nuggets-records",
@@ -337,7 +358,8 @@ const PLACES_DATA = {
       "description": "Kenmore Square institution since 1978 — one of the last of its kind after several Boston record shops closed.",
       "why": "A safer bet than In Your Ear given closure signals there — classic rock leaning but broad stock.",
       "tags": ["confirmed-open", "classic-rock"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "http://www.nuggetsrecords.com"
     },
     {
       "id": "armageddon-shop",
@@ -352,7 +374,8 @@ const PLACES_DATA = {
       "description": "Punk/hardcore/metal/industrial specialty shop.",
       "why": "Directly matches the fest's genre lineup — the priority record stop of the trip.",
       "tags": ["priority", "genre-match", "do-not-miss"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://armageddonshop.com"
     },
     {
       "id": "lucy-parsons-center",
@@ -367,7 +390,8 @@ const PLACES_DATA = {
       "description": "Collectively-run, nonprofit radical/anarchist bookstore and community space, running continuously since 1969. Zines, radical politics, feminism, labor, environmentalism sections.",
       "why": "The strongest DIY/punk-adjacent bookshop fit on the whole list — worth the T ride out to JP.",
       "tags": ["radical", "community-space", "do-not-miss"],
-      "status": "confirmed, currently open"
+      "status": "confirmed, currently open",
+      "website": "https://lucyparsonscenter.org"
     },
     {
       "id": "rodneys-bookstore",
@@ -382,7 +406,8 @@ const PLACES_DATA = {
       "description": "General used bookstore, all subjects, plus vintage poster reprints and fine art printing. Named after owner's dog.",
       "why": "The store other Boston booksellers point people to — real, unpretentious selection.",
       "tags": ["local-favorite"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": null
     },
     {
       "id": "raven-used-books",
@@ -397,7 +422,8 @@ const PLACES_DATA = {
       "description": "Scholarly/literary specialist, ~15,000 titles, strong philosophy/history/art sections, high turnover from university donations.",
       "why": "Best pick if the group wants something more academic/literary than Rodney's general stock.",
       "tags": ["needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "brattle-book-shop",
@@ -412,7 +438,8 @@ const PLACES_DATA = {
       "description": "One of America's oldest continuously operating used bookstores (est. 1825). Famous for the outdoor stalls in the alley alongside the building — $1, $5, and $8 bins in the open air. Three-story interior: general used downstairs, antiquarian and collectibles up top. Owner Ken Gloss is a fixture on PBS Antiques Roadshow appraising rare books.",
       "why": "The outdoor alley stalls alone are worth the detour — cheap, genuinely weird, all-weather (they've run through Boston winters for 200 years).",
       "tags": ["antiquarian", "outdoor-stalls", "institution", "downtown"],
-      "status": "confirmed — verify December hours"
+      "status": "confirmed — verify December hours",
+      "website": "https://www.brattlebookshop.com"
     },
     {
       "id": "trident-booksellers",
@@ -427,7 +454,8 @@ const PLACES_DATA = {
       "description": "Independent bookstore and café on Newbury Street since 1984. Strong small press, alternative, poetry, queer studies, and philosophy sections alongside a full café. One of the few Boston bookstores reliably open late and on holidays.",
       "why": "Good-faith indie with actual counterculture selection and a café to sit in — useful if you need a warm place to read on a December afternoon.",
       "tags": ["indie", "cafe", "late-night", "small-press"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://tridentbookscafe.com"
     },
     {
       "id": "pyramid-books-salem",
@@ -442,7 +470,8 @@ const PLACES_DATA = {
       "description": "Metaphysical and occult bookstore in Salem's Derby Street area. Books on witchcraft, ceremonial magic, herbalism, tarot, astrology, and folk religion alongside crystals, altar tools, and decks.",
       "why": "Most substantive occult book selection on the Salem day trip — actual books rather than witch-trial tourism kitsch.",
       "tags": ["occult", "metaphysical", "tarot", "witchcraft"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "allston-abbey",
@@ -457,7 +486,8 @@ const PLACES_DATA = {
       "description": "Currently active all-ages DIY house-show venue running regular hardcore/punk bills.",
       "why": "This is the actual current scene, not a museum piece — worth checking their show calendar for Dec 11-13 specifically.",
       "tags": ["diy", "all-ages", "check-calendar", "do-not-miss"],
-      "status": "active as of Aug 2026 — check safeinacrowd.com closer to the date"
+      "status": "active as of Aug 2026 — check safeinacrowd.com closer to the date",
+      "website": null
     },
     {
       "id": "obriens-pub",
@@ -472,7 +502,8 @@ const PLACES_DATA = {
       "description": "Small (75-cap) Irish dive bar/venue, regular punk/metal/rock/indie bookings, no backstage.",
       "why": "Smaller, scrappier alternative to the Allston Abbey — worth checking their listings too.",
       "tags": ["small-venue", "check-calendar"],
-      "status": "confirmed open, check show calendar for trip dates"
+      "status": "confirmed open, check show calendar for trip dates",
+      "website": "https://obrienspubboston.com"
     },
     {
       "id": "gallery-east-underground",
@@ -487,7 +518,8 @@ const PLACES_DATA = {
       "description": "Gallery East (1979) was one of the first all-ages hardcore venues in the country, hosting SS Decontrol and The Freeze. The Underground (1980-81) hosted Mission of Burma, The Cure, and New Order. Part of why Allston carries the \"Rat City\" nickname.",
       "why": "Context for the neighborhood you're staying in.",
       "tags": ["folklore", "context-only", "punk-history"],
-      "status": "historical/informational only"
+      "status": "historical/informational only",
+      "website": null
     },
     {
       "id": "grasshopper-vegan",
@@ -502,7 +534,8 @@ const PLACES_DATA = {
       "description": "Fully vegan pan-Asian restaurant, 25+ years running in Allston. Seitan/tofu-based Chinese and Southeast Asian dishes.",
       "why": "The most-cited vegan destination in Allston, full menu not just vegan-friendly options.",
       "tags": ["fully-vegan", "do-not-miss"],
-      "status": "confirmed, currently open at new location"
+      "status": "confirmed, currently open at new location",
+      "website": "https://www.grasshopperveganboston.com"
     },
     {
       "id": "rhythm-n-wraps",
@@ -517,14 +550,15 @@ const PLACES_DATA = {
       "description": "Vegan comfort food, wrap-focused menu.",
       "why": "Casual/quick option if a sit-down isn't in the cards.",
       "tags": ["vegan", "needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": null
     },
     {
       "id": "red-lentil",
       "name": "Red Lentil",
       "category": "food",
       "city": "Watertown",
-      "address": "Watertown, MA (specific address not confirmed)",
+      "address": "600 Mount Auburn St, Watertown, MA 02472",
       "lat": null,
       "lng": null,
       "hours": "Unverified",
@@ -532,7 +566,8 @@ const PLACES_DATA = {
       "description": "Vegetarian/vegan restaurant, a bit further out than the Allston cluster.",
       "why": "Worth it if the group has a car free and wants a proper sit-down vegetarian dinner.",
       "tags": ["needs-follow-up"],
-      "status": "needs address/hours verification"
+      "status": "needs address/hours verification",
+      "website": "https://www.theredlentil.com"
     },
     {
       "id": "life-alive-cambridge",
@@ -547,7 +582,8 @@ const PLACES_DATA = {
       "description": "Original/flagship Life Alive location — same fully plant-based menu as the Salem outpost, later hours here.",
       "why": "If Salem doesn't happen or a second Life Alive stop is wanted in Cambridge.",
       "tags": ["vegan", "late-hours"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.lifealive.com"
     },
     {
       "id": "roadrunner-venue-policy",
@@ -562,7 +598,8 @@ const PLACES_DATA = {
       "description": "No re-entry once your ticket is scanned. Bags must be single-compartment, max 12x12x6 inches; all backpacks banned. Fully cashless venue — cards/phone only. Metal detectors + full bag search at entry. No professional cameras/tripods/GoPros/drones. Coat check available for a cashless fee.",
       "why": "Directly affects what to bring and how you plan the two nights.",
       "tags": ["must-read", "logistics"],
-      "status": "confirmed via venue's own FAQ"
+      "status": "confirmed via venue's own FAQ",
+      "website": "https://roadrunnerboston.com"
     },
     {
       "id": "boston-weather-december",
@@ -577,7 +614,8 @@ const PLACES_DATA = {
       "description": "Average daily high ~40°F, low ~28°F in mid-December; real chance of snow plus periodic rain. Short daylight — sunset around 4:15 PM.",
       "why": "Pack real winter layers and something waterproof.",
       "tags": ["packing", "logistics"],
-      "status": "confirmed, based on historical averages — check forecast closer to date"
+      "status": "confirmed, based on historical averages — check forecast closer to date",
+      "website": null
     },
     {
       "id": "irish-village",
@@ -592,7 +630,8 @@ const PLACES_DATA = {
       "description": "No-frills neighborhood dive open since 1970, founded by a Galway native. Genuinely local. Live music Fri/Sat, trivia and karaoke other nights.",
       "why": "The most authentic, least touristy Irish pub option, and it's a five-minute walk from Kevin's.",
       "tags": ["local-favorite", "near-lodging", "do-not-miss", "late-hours"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": null
     },
     {
       "id": "corrib-pub",
@@ -607,7 +646,8 @@ const PLACES_DATA = {
       "description": "Brighton's oldest pub (est. 1969), full sit-down Irish-American menu alongside the bar.",
       "why": "Better pick if you want a real meal with your pint rather than just a toastie.",
       "tags": ["local-favorite", "near-lodging", "full-menu", "veggie-option"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.corribpub.com"
     },
     {
       "id": "pem",
@@ -622,7 +662,8 @@ const PLACES_DATA = {
       "description": "One of the oldest continuously operating museums in the US (est. 1799), major American/Asian/maritime art collections, plus Yin Yu Tang — a real 200-year-old 16-bedroom Qing Dynasty house shipped from China and re-erected on the museum campus.",
       "why": "The actual serious art museum in Salem, a total contrast to the Essex St witch-shop strip.",
       "tags": ["serious-art", "do-not-miss", "closed-tue-wed"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.pem.org"
     },
     {
       "id": "house-seven-gables",
@@ -637,7 +678,8 @@ const PLACES_DATA = {
       "description": "The real 1668 mansion that inspired Nathaniel Hawthorne's novel of the same name.",
       "why": "Real literary history, waterfront setting, less campy than Essex St attractions.",
       "tags": ["historic", "literary"],
-      "status": "confirmed, verify December hours"
+      "status": "confirmed, verify December hours",
+      "website": "https://7gables.org"
     },
     {
       "id": "ye-olde-pepper",
@@ -652,7 +694,8 @@ const PLACES_DATA = {
       "description": "America's oldest candy company (est. 1806), still selling Salem Gibraltars.",
       "why": "Only-in-Salem detail, quick stop.",
       "tags": ["atlas-obscura", "quick-stop", "historic"],
-      "status": "confirmed via Atlas Obscura, verify current hours"
+      "status": "confirmed via Atlas Obscura, verify current hours",
+      "website": "https://www.oldepeppercandy.com"
     },
     {
       "id": "isabella-stewart-gardner",
@@ -667,7 +710,8 @@ const PLACES_DATA = {
       "description": "A Venetian palazzo built to house Gardner's personal collection — three floors of galleries around a flower-filled courtyard, unchanged since her death in 1924. Also the site of the unsolved 1990 art heist.",
       "why": "One of the most atmospheric, unusual art museums in the US.",
       "tags": ["do-not-miss", "atmospheric", "art-heist-history"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.gardnermuseum.org"
     },
     {
       "id": "ica-boston",
@@ -682,7 +726,8 @@ const PLACES_DATA = {
       "description": "Contemporary art in film, video, performance, and visual media, right on the harbor.",
       "why": "If the group wants a straightforward good museum day.",
       "tags": ["contemporary-art"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.icaboston.org"
     },
     {
       "id": "museum-bad-art",
@@ -697,7 +742,8 @@ const PLACES_DATA = {
       "description": "A real, earnestly-run museum entirely dedicated to sincerely bad art, ~900 pieces with written interpretive placards. Lives inside a brewery taproom.",
       "why": "Genuinely funny, free, doubles as a bar stop.",
       "tags": ["free", "funny", "do-not-miss", "doubles-as-bar"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://museumofbadart.org"
     },
     {
       "id": "boston-athenaeum",
@@ -712,7 +758,8 @@ const PLACES_DATA = {
       "description": "A private library and museum since 1807 — historic reading rooms, reportedly holds an anthropodermic book (bound in human skin).",
       "why": "Atmospheric, historic, dark trivia that fits the trip's vibe.",
       "tags": ["atlas-obscura", "historic", "limited-access"],
-      "status": "needs current tour-hours verification"
+      "status": "needs current tour-hours verification",
+      "website": "https://www.bostonathenaeum.org"
     },
     {
       "id": "mapparium",
@@ -722,12 +769,13 @@ const PLACES_DATA = {
       "address": "200 Massachusetts Ave, Boston, MA 02115 (Mary Baker Eddy Library)",
       "lat": 42.3430,
       "lng": -71.0865,
-      "hours": "Typically closed Mon, check marybakeredddylibrary.org for current schedule",
+      "hours": "Typically closed Mon, check marybakereddylibrary.org for current schedule",
       "price": "Paid admission",
       "description": "A three-story, walk-through, inside-out stained-glass globe of the world built in 1935, frozen at 1935 political borders.",
       "why": "Genuinely unusual architecture/art object, quick visit, very photogenic.",
       "tags": ["atlas-obscura", "unique-architecture", "quick-stop"],
-      "status": "confirmed exists, verify current hours"
+      "status": "confirmed exists, verify current hours",
+      "website": "https://www.marybakereddylibrary.org"
     },
     {
       "id": "yoma-boston",
@@ -737,12 +785,13 @@ const PLACES_DATA = {
       "address": "5 N Beacon St, Allston, MA 02134",
       "lat": 42.3556,
       "lng": -71.1360,
-      "hours": "Verify — not confirmed in this pass",
+      "hours": "Daily 12–9 PM",
       "price": "$$ (Burmese entrees)",
       "description": "Vegan-friendly Burmese restaurant — tea leaf salad, samosas, chickpea tofu, garlic noodles, standout lentil \"spice mountain\" stew.",
       "why": "Genuinely different cuisine, short walk/drive from the Airbnb.",
       "tags": ["local-favorite", "near-lodging", "unique-cuisine"],
-      "status": "confirmed via multiple local sources, verify hours"
+      "status": "confirmed via multiple local sources, verify hours",
+      "website": "https://yomaboston.com"
     },
     {
       "id": "veggie-galaxy",
@@ -757,7 +806,8 @@ const PLACES_DATA = {
       "description": "Fully vegetarian classic American diner (everything can be made vegan), on-site 100%-vegan bakery. Boston Magazine's Best of Boston pick.",
       "why": "One of the most consistently recommended vegetarian spots in the metro area.",
       "tags": ["do-not-miss", "diner", "large-portions"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.veggiegalaxy.com"
     },
     {
       "id": "my-thai-vegan",
@@ -772,7 +822,8 @@ const PLACES_DATA = {
       "description": "Fully vegan Thai, family-run, extensive menu of veggie-meat versions of Thai classics.",
       "why": "Repeatedly described as a years-long favorite by Boston vegetarians/vegans.",
       "tags": ["do-not-miss", "fully-vegan", "worth-the-trip"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.mythaivegancafe.com"
     },
     {
       "id": "fomu",
@@ -787,7 +838,8 @@ const PLACES_DATA = {
       "description": "All-vegan ice cream, coconut-cream base, hand-scooped, made locally in small batches.",
       "why": "Dessert stop that's actually vegan, good add-on after other food stops.",
       "tags": ["dessert", "fully-vegan"],
-      "status": "confirmed at this location — South End location shows CLOSED, use Fenway"
+      "status": "confirmed at this location — South End location shows CLOSED, use Fenway",
+      "website": "https://www.fomuicecream.com"
     },
     {
       "id": "clover-food-lab",
@@ -802,7 +854,8 @@ const PLACES_DATA = {
       "description": "Vegetarian fast-casual chain, menu changes daily based on local/seasonal ingredients.",
       "why": "Reliable, cheap, vegetarian by default — useful quick lunch fallback.",
       "tags": ["reliable", "quick", "multiple-locations"],
-      "status": "confirmed, hours vary by location"
+      "status": "confirmed, hours vary by location",
+      "website": "https://www.cloverfoodlab.com"
     },
     {
       "id": "freedom-trail",
@@ -817,7 +870,8 @@ const PLACES_DATA = {
       "description": "2.5-mile red-brick-marked walking trail through 16 Revolutionary War-era sites — Old North Church, Paul Revere's House, Old State House, Granary Burying Ground.",
       "why": "The single most obvious \"if you do one touristy thing\" pick — free, walkable, less crowded in December.",
       "tags": ["classic", "free", "self-guided", "winter-friendly"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.thefreedomtrail.org"
     },
     {
       "id": "fenway-park-tour",
@@ -832,7 +886,8 @@ const PLACES_DATA = {
       "description": "Guided tour of the oldest active MLB ballpark (1912) — press box, Green Monster, dugouts, visiting locker room.",
       "why": "One of the few touristy things actually improved by an off-season visit.",
       "tags": ["winter-recommended", "indoor-outdoor-mix"],
-      "status": "confirmed, 2026 pricing"
+      "status": "confirmed, 2026 pricing",
+      "website": "https://www.mlb.com/red-sox/ballpark/tours"
     },
     {
       "id": "frog-pond-skating",
@@ -847,7 +902,8 @@ const PLACES_DATA = {
       "description": "Voted #1 outdoor rink in the US by USA Today. Right in Boston Common, concessions and warming area on-site.",
       "why": "Genuinely well-matched to the actual December dates.",
       "tags": ["winter-recommended", "classic", "seasonal"],
-      "status": "confirmed for 2025-26 season — reconfirm hours closer to date"
+      "status": "confirmed for 2025-26 season — reconfirm hours closer to date",
+      "website": "https://bostonfrogpond.com"
     },
     {
       "id": "north-end",
@@ -862,7 +918,8 @@ const PLACES_DATA = {
       "description": "Boston's Italian neighborhood — narrow streets, Italian bakeries and restaurants, the classic cannoli wars between Mike's Pastry and Modern Pastry.",
       "why": "Included as the classic pick but flagged as the most tourist-trap-adjacent entry on the whole list.",
       "tags": ["touristy", "cash-only", "skip-if-not-interested"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.mikespastry.com"
     },
     {
       "id": "faneuil-hall",
@@ -877,7 +934,8 @@ const PLACES_DATA = {
       "description": "Historic 1826 market complex — food hall, shops, street performers, adjacent to Faneuil Hall itself.",
       "why": "The single most mainstream, most-photographed spot in Boston.",
       "tags": ["touristy", "classic", "food-hall"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": "https://www.faneuilhallmarketplace.com"
     },
     {
       "id": "harvard-square",
@@ -892,7 +950,8 @@ const PLACES_DATA = {
       "description": "Harvard's historic campus and surrounding square, plus MIT a short walk/T ride further.",
       "why": "Already adjacent to Rodney's, Raven, and Armageddon Shop — an easy add rather than a separate trip.",
       "tags": ["free", "combine-with-other-stops"],
-      "status": "confirmed"
+      "status": "confirmed",
+      "website": null
     },
     {
       "id": "pickering-wharf",
@@ -907,7 +966,8 @@ const PLACES_DATA = {
       "description": "Salem's harbor-facing shopping and marina area — a different side of town from the Essex St witch-shop strip.",
       "why": "The \"actually see the water\" side of Salem.",
       "tags": ["touristy", "waterfront", "quick-stop"],
-      "status": "confirmed exists, verify current shop lineup"
+      "status": "confirmed exists, verify current shop lineup",
+      "website": null
     }
   ]
 };
