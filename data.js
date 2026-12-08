@@ -10,6 +10,70 @@ const PLACES_DATA = {
   "cities": ["Boston (Brighton)", "Boston (Allston)", "Boston (Back Bay)", "Boston (Chinatown)", "Boston (Fenway)", "Boston (Seaport)", "Boston (Dorchester)", "Boston (Beacon Hill)", "Boston (North End)", "Boston (downtown)", "Boston (Christian Science Plaza)", "Boston/Salem", "Boston (Jamaica Plain)", "Boston (Kenmore)", "Beverly", "Cambridge", "Cambridge (Central Square)", "Cambridge (Harvard Square)", "Watertown", "Salem", "Multiple"],
   "places": [
     {
+      "id": "plan-1",
+      "name": "Day 1 — Fri 12/11: arrive + Doomriders pre-show",
+      "category": "logistics",
+      "city": "Boston (Brighton)",
+      "address": "Day plan",
+      "lat": null,
+      "lng": null,
+      "hours": "Evening: Garage B doors 7:00 PM",
+      "price": "N/A",
+      "description": "Land at Logan, pick up the car, check in at Kevin's (free parking). Dinner nearby. Walk ~15 min to Garage B at the Charles River Speedway for doors at 7. Severed Boy 7:30 · Waxed 8:15 · Whores. 9:00 · Doomriders 10:00–11:00.",
+      "why": "Easy first night close to the Airbnb — save energy for a long Saturday.",
+      "tags": ["itinerary", "friday"],
+      "status": "plan as of Dec 8 — adjust as needed",
+      "website": null
+    },
+    {
+      "id": "plan-2",
+      "name": "Day 2 — Sat 12/12: Salem, then Saddest Day night 1",
+      "category": "logistics",
+      "city": "Boston/Salem",
+      "address": "Day plan",
+      "lat": null,
+      "lng": null,
+      "hours": "Leave Brighton ~8:45 AM · leave Salem 3:15 or 4:00 PM",
+      "price": "N/A",
+      "description": "8:45 leave Brighton (~40 min drive). 9:30 breakfast at Gulu-Gulu (opens 8). 10:00 Witch Trials Memorial + Charter St Burying Point (outdoors). 10:30 PEM Salem Stories (30–45 min) or HausWitch (opens 10). 11:00 Omen, Crow Haven and the Witch Board Museum open. ~12:30 lunch at Not Ya Mama's (weekends 11–4). Afternoon: more shops, or the Seven Gables (Christmas tours run 2:30 on select dates — check if Dec 12 has one; only fits with the 4:00 departure). Leave Salem by 3:15 for Deaf Club (4:15) or by 4:00 for Pig Pen (5:00). Night: Crowbar 7:15 · Converge 8:20 · Neurosis 9:30–end. After show at O'Brien's (doors 10, Deaf Club 12:00).",
+      "why": "Saturday's early slots are the easiest to miss — Deaf Club plays again at the O'Brien's after show. Forecast is clear, high ~45°F.",
+      "tags": ["itinerary", "saturday", "salem"],
+      "status": "plan as of Dec 8 — adjust as needed",
+      "website": null
+    },
+    {
+      "id": "plan-3",
+      "name": "Day 3 — Sun 12/13: Hydra Head panel + Jane Doe",
+      "category": "logistics",
+      "city": "Boston (Brighton)",
+      "address": "Day plan",
+      "lat": null,
+      "lng": null,
+      "hours": "Panel 1:00 PM · doors 3:00 PM",
+      "price": "N/A",
+      "description": "Sleep in after the late Saturday. Brunch, then the free Hydra Head panel at Broken Records at 1:00 (Aaron Turner, Nate Newton, Brodsky, McGrath + Brodsky/McGrath live set). Doors 3:00. Fuming Mouth 3:30 · Habak 4:15 · Reversal of Man 5:00 · Deadguy 5:45 · Agriculture 6:30 · Baroness 7:15 · Chat Pile 8:20 · Converge (Jane Doe) 9:25–end. Re-entry until 8 PM if you want a break at Kevin's.",
+      "why": "The day to protect — don't schedule anything away from Brighton.",
+      "tags": ["itinerary", "sunday"],
+      "status": "plan as of Dec 8 — adjust as needed",
+      "website": null
+    },
+    {
+      "id": "plan-4",
+      "name": "Day 4 — Mon 12/14: fly home (11:00 AM)",
+      "category": "logistics",
+      "city": "Boston (Brighton)",
+      "address": "Day plan",
+      "lat": null,
+      "lng": null,
+      "hours": "Leave Kevin's by ~8:00 AM",
+      "price": "N/A",
+      "description": "Pack Sunday night. Leave Brighton by ~8:00 AM, refuel, return the car at the Logan Rental Car Center (15 Transportation Way), shuttle to the terminal, aim to be at security by ~9:15. Forecast: heavy rain (75%, ~0.75 in), gusts to ~19 mph — expect slower traffic through the tunnel and allow extra time.",
+      "why": "Two late nights + rain + a rental return is how people miss morning flights.",
+      "tags": ["itinerary", "monday", "departure", "must-read"],
+      "status": "plan as of Dec 8 — adjust as needed",
+      "website": null
+    },
+    {
       "id": "saddest-day-2026",
       "name": "Saddest Day 2026",
       "category": "venue",
@@ -69,8 +133,8 @@ const PLACES_DATA = {
       "price": "Separate ticket via AXS (not included in fest passes)",
       "description": "Official Saddest Day pre-party, all ages. Doomriders (Nate Newton's band, out of hibernation) headline with Whores. (Atlanta noise rock), Waxed, and Severed Boy (Somerville death/black/doom).",
       "why": "It's on arrival night, it's Converge-adjacent, and it's ~15 min walk from Kevin's.",
-      "tags": ["friday", "pre-show", "sold-out", "near-lodging"],
-      "status": "SOLD OUT — AXS Official Resale only",
+      "tags": ["friday", "pre-show", "attending", "near-lodging"],
+      "status": "GOING — tickets secured (show is sold out)",
       "website": "https://www.axs.com/events/1669646/doomriders-tickets"
     },
     {
@@ -134,7 +198,7 @@ const PLACES_DATA = {
       "description": "Home of Judge Jonathan Corwin (1642/1675-built), the only structure in Salem with a direct physical tie to the 1692 trials. Everything else in town is dramatization or reconstruction.",
       "why": "Real history vs. Salem's usual theater.",
       "tags": ["authentic", "historic"],
-      "status": "needs verification — call for winter hours before planning around it",
+      "status": "likely closed for the season — skip unless they confirm by phone (978-744-8815)",
       "website": "https://thewitchhouse.org"
     },
     {
@@ -643,10 +707,10 @@ const PLACES_DATA = {
       "lng": null,
       "hours": "N/A",
       "price": "N/A",
-      "description": "Average daily high ~40°F, low ~28°F in mid-December; real chance of snow plus periodic rain. Short daylight — sunset around 4:15 PM.",
+      "description": "Forecast as of Dec 8 — Fri 12/11: high 43°F / low 37°F, partly cloudy. Sat 12/12: 45°F / 31°F, clear. Sun 12/13: 50°F / 31°F, partly cloudy. Mon 12/14: 58°F / 51°F, heavy rain likely (75%), gusts ~19 mph. Late nights after the shows will be around freezing — bring a warm layer for walking back to Kevin's; there's coat check inside.",
       "why": "Pack real winter layers and something waterproof.",
       "tags": ["packing", "logistics"],
-      "status": "confirmed, based on historical averages — check forecast closer to date",
+      "status": "forecast as of Dec 8 — recheck Friday",
       "website": null
     },
     {
@@ -705,12 +769,12 @@ const PLACES_DATA = {
       "address": "115 Derby St, Salem, MA 01970",
       "lat": 42.5205,
       "lng": -70.8875,
-      "hours": "Open daily in December (historically 10 AM–4 PM in Dec); house tour switches to the 'Christmas at The Gables' tour. Closed Dec 25.",
+      "hours": "Open daily 10 AM–5 PM. 'Christmas at The Gables' tours run 2:30 PM on select December dates ($35; some sell out) — check 7gables.org/events for Dec 12.",
       "price": "Paid admission for house tour; grounds often free",
       "description": "The real 1668 mansion that inspired Nathaniel Hawthorne's novel of the same name.",
       "why": "Real literary history, waterfront setting, less campy than Essex St attractions.",
       "tags": ["historic", "literary"],
-      "status": "confirmed open in December — reconfirm exact hours on 7gables.org",
+      "status": "confirmed open daily — a 2:30 Christmas tour only fits if you leave Salem at 4:00",
       "website": "https://7gables.org"
     },
     {
