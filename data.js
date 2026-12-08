@@ -6,13 +6,13 @@ const PLACES_DATA = {
     "travelers": ["Matt", "Sean", "Jaron"],
     "base": "Boston Landing / Brighton, MA"
   },
-  "categories": ["venue", "lodging", "museum", "folklore", "occult", "food", "bar", "records", "books", "neighborhood", "history", "activity", "logistics"],
+  "categories": ["itinerary", "venue", "lodging", "museum", "folklore", "occult", "food", "bar", "records", "books", "neighborhood", "history", "activity", "logistics"],
   "cities": ["Boston (Brighton)", "Boston (Allston)", "Boston (Back Bay)", "Boston (Chinatown)", "Boston (Fenway)", "Boston (Seaport)", "Boston (Dorchester)", "Boston (Beacon Hill)", "Boston (North End)", "Boston (downtown)", "Boston (Christian Science Plaza)", "Boston/Salem", "Boston (Jamaica Plain)", "Boston (Kenmore)", "Beverly", "Cambridge", "Cambridge (Central Square)", "Cambridge (Harvard Square)", "Watertown", "Salem", "Multiple"],
   "places": [
     {
       "id": "plan-1",
       "name": "Day 1 — Fri 12/11: arrive + Doomriders pre-show",
-      "category": "logistics",
+      "category": "itinerary",
       "city": "Boston (Brighton)",
       "address": "Day plan",
       "lat": null,
@@ -28,7 +28,7 @@ const PLACES_DATA = {
     {
       "id": "plan-2",
       "name": "Day 2 — Sat 12/12: Salem, then Saddest Day night 1",
-      "category": "logistics",
+      "category": "itinerary",
       "city": "Boston/Salem",
       "address": "Day plan",
       "lat": null,
@@ -44,7 +44,7 @@ const PLACES_DATA = {
     {
       "id": "plan-3",
       "name": "Day 3 — Sun 12/13: Hydra Head panel + Jane Doe",
-      "category": "logistics",
+      "category": "itinerary",
       "city": "Boston (Brighton)",
       "address": "Day plan",
       "lat": null,
@@ -60,7 +60,7 @@ const PLACES_DATA = {
     {
       "id": "plan-4",
       "name": "Day 4 — Mon 12/14: fly home (11:00 AM)",
-      "category": "logistics",
+      "category": "itinerary",
       "city": "Boston (Brighton)",
       "address": "Day plan",
       "lat": null,

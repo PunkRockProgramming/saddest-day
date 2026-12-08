@@ -5,6 +5,7 @@ const categories = PLACES_DATA.categories;
 const cities = PLACES_DATA.cities;
 
 const CATEGORY_COLORS = {
+  itinerary:    '#f5f0e6',
   venue:        '#ff2222',
   lodging:      '#ffd700',
   museum:       '#4499ff',
@@ -100,11 +101,12 @@ function esc(s) {
 // ── Grouping helpers ───────────────────────────────────────────────────
 
 function locationBucket(p) {
+  if (p.category === 'itinerary') return 'plan';
   return p.city === 'Salem' ? 'salem' : 'boston';
 }
 
-const LOCATION_ORDER = ['boston', 'salem'];
-const LOCATION_LABELS = { boston: 'Boston Area', salem: 'Salem' };
+const LOCATION_ORDER = ['plan', 'boston', 'salem'];
+const LOCATION_LABELS = { plan: 'Trip Plan', boston: 'Boston Area', salem: 'Salem' };
 
 // ── List rendering ─────────────────────────────────────────────────────
 
@@ -201,7 +203,7 @@ function showDetail(id) {
     : '';
 
   // Fall back to Google Maps for places without a website
-  const skipMaps = p.category === 'logistics'
+  const skipMaps = p.category === 'logistics' || p.category === 'itinerary'
     || /not visitable|informational only|historical.*only/i.test(p.status || '')
     || /private residence|circulates show-by-show|not publicized|^N\/A|^Applies to/i.test(p.address || '');
   const mapsQ = encodeURIComponent(
