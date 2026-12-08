@@ -36,7 +36,7 @@ const PLACES_DATA = {
       "hours": "Leave Brighton ~8:45 AM · leave Salem 3:15 or 4:00 PM",
       "price": "N/A",
       "description": "8:45 leave Brighton (~40 min drive). 9:30 breakfast at Gulu-Gulu (opens 8). 10:00 Witch Trials Memorial + Charter St Burying Point (outdoors). 10:30 PEM Salem Stories (30–45 min) or HausWitch (opens 10). 11:00 Omen, Crow Haven and the Witch Board Museum open. ~12:30 lunch at Not Ya Mama's (weekends 11–4). Afternoon: more shops, or the Seven Gables (Christmas tours run 2:30 on select dates — check if Dec 12 has one; only fits with the 4:00 departure). Leave Salem by 3:15 for Deaf Club (4:15) or by 4:00 for Pig Pen (5:00). Night: Crowbar 7:15 · Converge 8:20 · Neurosis 9:30–end. After show at O'Brien's (doors 10, Deaf Club 12:00).",
-      "why": "Saturday's early slots are the easiest to miss — Deaf Club plays again at the O'Brien's after show. Forecast is clear, high ~45°F.",
+      "why": "Saturday's early slots are the easiest to miss — Deaf Club plays again at the O'Brien's after show. Forecast is sunny, high 46°F, low 27°F.",
       "tags": ["itinerary", "saturday", "salem"],
       "status": "plan as of Dec 8 — adjust as needed",
       "website": null
@@ -67,8 +67,8 @@ const PLACES_DATA = {
       "lng": null,
       "hours": "Leave Kevin's by ~8:00 AM",
       "price": "N/A",
-      "description": "Pack Sunday night. Leave Brighton by ~8:00 AM, refuel, return the car at the Logan Rental Car Center (15 Transportation Way), shuttle to the terminal, aim to be at security by ~9:15. Forecast: heavy rain (75%, ~0.75 in), gusts to ~19 mph — expect slower traffic through the tunnel and allow extra time.",
-      "why": "Two late nights + rain + a rental return is how people miss morning flights.",
+      "description": "Pack Sunday night. Leave Brighton by ~8:00 AM, refuel, return the car at the Logan Rental Car Center (15 Transportation Way), shuttle to the terminal, aim to be at security by ~9:15. Forecast: light rain moving in Monday afternoon (66%) — the morning should be dry, but recheck Sunday night.",
+      "why": "Two late nights + a rental return is how people miss morning flights.",
       "tags": ["itinerary", "monday", "departure", "must-read"],
       "status": "plan as of Dec 8 — adjust as needed",
       "website": null
@@ -707,7 +707,7 @@ const PLACES_DATA = {
       "lng": null,
       "hours": "N/A",
       "price": "N/A",
-      "description": "Forecast as of Dec 8 — Fri 12/11: high 43°F / low 37°F, partly cloudy. Sat 12/12: 45°F / 31°F, clear. Sun 12/13: 50°F / 31°F, partly cloudy. Mon 12/14: 58°F / 51°F, heavy rain likely (75%), gusts ~19 mph. Late nights after the shows will be around freezing — bring a warm layer for walking back to Kevin's; there's coat check inside.",
+      "description": "Forecast as of Dec 8 — Fri 12/11: 45°F / 35°F, AM clouds, PM sun (24% precip). Sat 12/12: 46°F / 27°F, sunny (2%). Sun 12/13: 50°F / 41°F, mostly sunny (3%). Mon 12/14: 59°F / 55°F, PM light rain (66%) — should hold off until after an 11 AM flight. Saturday night drops to the upper 20s — bring a real layer for the walk back from Roadrunner/O'Brien's; there's coat check inside.",
       "why": "Pack real winter layers and something waterproof.",
       "tags": ["packing", "logistics"],
       "status": "forecast as of Dec 8 — recheck Friday",
